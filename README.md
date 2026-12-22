@@ -57,7 +57,7 @@ Five invented importers of power tools from Chinese suppliers, October 2024 to S
 
 ## The dashboard
 
-The same analysis in a Streamlit app: choose which rivals to compare, the period and the product, and download the lines behind every figure.
+The same analysis in a [live Streamlit app](https://competidores-globalaize.streamlit.app/) (in Spanish): choose which rivals to compare, the period and the product, and download the lines behind every figure.
 
 ![The dashboard: who gains market, with your company's line against each rival's](docs/img/tablero-participacion.png)
 

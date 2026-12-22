@@ -57,7 +57,7 @@ Cinco importadores inventados de herramientas eléctricas de proveedores chinos,
 
 ## El tablero
 
-El mismo análisis en una app de Streamlit: elegís contra qué rivales comparar, el período y el producto, y bajás las líneas que hay detrás de cada cifra.
+El mismo análisis en una [app de Streamlit](https://competidores-globalaize.streamlit.app/): elegís contra qué rivales comparar, el período y el producto, y bajás las líneas que hay detrás de cada cifra.
 
 ![El tablero: quién gana mercado, con la línea de tu empresa frente a la de cada rival](docs/img/tablero-participacion.png)
 
