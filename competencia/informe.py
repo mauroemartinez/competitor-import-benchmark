@@ -174,6 +174,14 @@ PLANTILLA = r"""<!doctype html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>A qué precio importa tu competencia | GlobalAIze</title>
 <meta name="description" content="Ejemplo con datos sintéticos: a qué precio importa cada rival, tu participación de mercado frente a la suya y qué significa para tu próxima cotización.">
+<meta property="og:title" content="A qué precio importa tu competencia">
+<meta property="og:description" content="Ejemplo con datos sintéticos: a qué precio importa cada rival, tu participación de mercado frente a la suya y qué significa para tu próxima cotización.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mauroemartinez.github.io/competitor-import-benchmark/">
+<meta property="og:image" content="https://mauroemartinez.github.io/competitor-import-benchmark/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="{{ fondo }}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
